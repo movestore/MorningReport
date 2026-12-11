@@ -1,6 +1,7 @@
 ShinyModule.R
 README.md
 renv/
+renv.lock
 *.Rproj
 appspec.json
 data/local_app_files/
